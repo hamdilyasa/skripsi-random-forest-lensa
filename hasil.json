@@ -1,0 +1,671 @@
+{
+  "dataset": {
+    "jumlah_baris_awal": 6101,
+    "jumlah_kolom_awal": 19,
+    "transaksi_per_bulan": {
+      "Januari": 1126,
+      "Februari": 909,
+      "Maret": 750,
+      "April": 1117,
+      "Mei": 1101,
+      "Juni": 1098
+    },
+    "jenis_kelamin": {
+      "Perempuan": 3914,
+      "Laki-laki": 2187
+    }
+  },
+  "pelabelan": {
+    "kategori_awal": {
+      "Single Vision": 3607,
+      "Bifokal": 1516,
+      "Progresif": 978
+    },
+    "progresif_dikeluarkan": 978,
+    "baris_setelah_seleksi": 5123
+  },
+  "preprocessing": {
+    "baris_kosong_dihapus": 0,
+    "add_kosong_diisi_0": 0,
+    "duplikat_identik": 0,
+    "duplikat_kombinasi_resep": 137,
+    "baris_terlibat_kombinasi_sama": 232,
+    "bukan_kelipatan_025": {
+      "od_sph": 0,
+      "od_cyl": 0,
+      "os_sph": 0,
+      "os_cyl": 0,
+      "add": 0
+    },
+    "silinder_positif": {
+      "od_cyl": 0,
+      "os_cyl": 0
+    },
+    "aksis_diperbaiki": {
+      "od": 0,
+      "os": 1
+    },
+    "rentang": {
+      "sph_min": -17.0,
+      "sph_max": 13.0,
+      "usia_min": 3,
+      "usia_max": 88
+    },
+    "baris_akhir": 5123,
+    "single_vision": 3607,
+    "bifokal": 1516
+  },
+  "eksplorasi": {
+    "median_usia": {
+      "single_vision": 27.0,
+      "bifokal": 57.0
+    },
+    "usia_bifokal_termuda": 36,
+    "median_sph": {
+      "od_sph": {
+        "Single Vision": -2.0,
+        "Bifokal": 0.0
+      },
+      "os_sph": {
+        "Single Vision": -1.75,
+        "Bifokal": 0.0
+      }
+    },
+    "proporsi_sph_positif_min1_mata": {
+      "single_vision": 0.10341003604103133,
+      "bifokal": 0.5422163588390502
+    },
+    "korelasi_dengan_label": {
+      "usia": 0.671,
+      "od_sph": 0.42,
+      "od_cyl": 0.075,
+      "od_axis": -0.05,
+      "os_sph": 0.413,
+      "os_cyl": 0.062,
+      "os_axis": -0.047
+    },
+    "korelasi_od_os": {
+      "sph": 0.9284499647640809,
+      "cyl": 0.7336710475474756
+    }
+  },
+  "aturan_add": {
+    "akurasi": 1.0,
+    "jumlah_salah": 0
+  },
+  "pembagian": {
+    "latih": 4098,
+    "latih_bifokal": 1213,
+    "uji": 1025,
+    "uji_bifokal": 303
+  },
+  "gridsearch_DT": {
+    "jumlah_kombinasi": 144,
+    "durasi_detik": 5.146720886230469,
+    "param_terbaik": {
+      "criterion": "gini",
+      "max_depth": 7,
+      "min_samples_leaf": 5,
+      "min_samples_split": 20
+    },
+    "f1_validasi_terbaik": 0.8354234957370925,
+    "top5": [
+      {
+        "No.": 1,
+        "criterion": "gini",
+        "max_depth": "7",
+        "min_samples_split": "20",
+        "min_samples_leaf": "5",
+        "F1 validasi": 0.8354
+      },
+      {
+        "No.": 2,
+        "criterion": "entropy",
+        "max_depth": "7",
+        "min_samples_split": "2",
+        "min_samples_leaf": "20",
+        "F1 validasi": 0.8347
+      },
+      {
+        "No.": 3,
+        "criterion": "entropy",
+        "max_depth": "7",
+        "min_samples_split": "10",
+        "min_samples_leaf": "20",
+        "F1 validasi": 0.8347
+      },
+      {
+        "No.": 4,
+        "criterion": "entropy",
+        "max_depth": "7",
+        "min_samples_split": "20",
+        "min_samples_leaf": "20",
+        "F1 validasi": 0.8347
+      },
+      {
+        "No.": 5,
+        "criterion": "entropy",
+        "max_depth": "7",
+        "min_samples_split": "2",
+        "min_samples_leaf": "5",
+        "F1 validasi": 0.8345
+      }
+    ]
+  },
+  "gridsearch_RF": {
+    "jumlah_kombinasi": 162,
+    "durasi_detik": 171.73407363891602,
+    "param_terbaik": {
+      "max_depth": 10,
+      "max_features": "sqrt",
+      "min_samples_leaf": 2,
+      "min_samples_split": 10,
+      "n_estimators": 100
+    },
+    "f1_validasi_terbaik": 0.8579308271756044,
+    "top5": [
+      {
+        "No.": 1,
+        "n_estimators": "100",
+        "max_depth": "10",
+        "min_samples_split": "10",
+        "min_samples_leaf": "2",
+        "max_features": "sqrt",
+        "F1 validasi": 0.8579
+      },
+      {
+        "No.": 2,
+        "n_estimators": "100",
+        "max_depth": "10",
+        "min_samples_split": "10",
+        "min_samples_leaf": "2",
+        "max_features": "log2",
+        "F1 validasi": 0.8579
+      },
+      {
+        "No.": 3,
+        "n_estimators": "100",
+        "max_depth": "10",
+        "min_samples_split": "5",
+        "min_samples_leaf": "2",
+        "max_features": "sqrt",
+        "F1 validasi": 0.8577
+      },
+      {
+        "No.": 4,
+        "n_estimators": "100",
+        "max_depth": "10",
+        "min_samples_split": "5",
+        "min_samples_leaf": "2",
+        "max_features": "log2",
+        "F1 validasi": 0.8577
+      },
+      {
+        "No.": 5,
+        "n_estimators": "300",
+        "max_depth": "10",
+        "min_samples_split": "5",
+        "min_samples_leaf": "2",
+        "max_features": "sqrt",
+        "F1 validasi": 0.8568
+      }
+    ]
+  },
+  "mcnemar": {
+    "DT Skenario 1 vs RF Skenario 1": {
+      "b": 27,
+      "c": 56,
+      "chi2": 9.44578313253012,
+      "p": 0.00211635115004815
+    },
+    "DT Skenario 2 vs RF Skenario 2": {
+      "b": 20,
+      "c": 19,
+      "chi2": 0.0,
+      "p": 1.0
+    },
+    "DT Skenario 1 vs DT Skenario 2": {
+      "b": 32,
+      "c": 59,
+      "chi2": 7.428571428571429,
+      "p": 0.0064196285414337044
+    },
+    "RF Skenario 1 vs RF Skenario 2": {
+      "b": 8,
+      "c": 5,
+      "chi2": 0.3076923076923077,
+      "p": 0.5790997419539188
+    },
+    "Aturan usia vs DT Skenario 2": {
+      "b": 38,
+      "c": 91,
+      "chi2": 20.96124031007752,
+      "p": 4.686698976551535e-06
+    },
+    "Aturan usia vs RF Skenario 2": {
+      "b": 40,
+      "c": 92,
+      "chi2": 19.704545454545453,
+      "p": 9.038611911281896e-06
+    }
+  },
+  "repeated_cv": {
+    "DT Skenario 2": {
+      "mean": 0.8293868550463486,
+      "std": 0.01625873293735357,
+      "n": 50
+    },
+    "RF Skenario 2": {
+      "mean": 0.8523592173068226,
+      "std": 0.014906178298953725,
+      "n": 50
+    }
+  },
+  "kepentingan_fitur": {
+    "Usia": {
+      "MDI DT": 0.7189,
+      "MDI RF": 0.4698,
+      "PI DT": 0.4037,
+      "PI DT std": 0.0241,
+      "PI RF": 0.4007,
+      "PI RF std": 0.0216
+    },
+    "OS Sph": {
+      "MDI DT": 0.0969,
+      "MDI RF": 0.1783,
+      "PI DT": 0.0971,
+      "PI DT std": 0.0139,
+      "PI RF": 0.1097,
+      "PI RF std": 0.0151
+    },
+    "OD Sph": {
+      "MDI DT": 0.1396,
+      "MDI RF": 0.2129,
+      "PI DT": 0.0547,
+      "PI DT std": 0.0077,
+      "PI RF": 0.0574,
+      "PI RF std": 0.011
+    },
+    "OD Axis": {
+      "MDI DT": 0.0013,
+      "MDI RF": 0.0497,
+      "PI DT": 0.0,
+      "PI DT std": 0.0,
+      "PI RF": 0.0049,
+      "PI RF std": 0.005
+    },
+    "OS Axis": {
+      "MDI DT": 0.0023,
+      "MDI RF": 0.0448,
+      "PI DT": -0.0021,
+      "PI DT std": 0.0018,
+      "PI RF": 0.0029,
+      "PI RF std": 0.0046
+    },
+    "OD Cyl": {
+      "MDI DT": 0.0171,
+      "MDI RF": 0.0213,
+      "PI DT": 0.0105,
+      "PI DT std": 0.0043,
+      "PI RF": 0.0014,
+      "PI RF std": 0.0045
+    },
+    "OS Cyl": {
+      "MDI DT": 0.024,
+      "MDI RF": 0.0232,
+      "PI DT": -0.0003,
+      "PI DT std": 0.0024,
+      "PI RF": -0.0006,
+      "PI RF std": 0.003
+    }
+  },
+  "skenario3": {
+    "Usia saja": {
+      "DT": {
+        "accuracy_latih": 0.8506588579795022,
+        "accuracy": 0.8536585365853658,
+        "precision": 0.7256637168141593,
+        "recall": 0.8118811881188119,
+        "f1": 0.7663551401869159,
+        "auc": 0.9196721611219293,
+        "confusion_matrix": [
+          [
+            629,
+            93
+          ],
+          [
+            57,
+            246
+          ]
+        ]
+      },
+      "RF": {
+        "accuracy_latih": 0.8506588579795022,
+        "accuracy": 0.8536585365853658,
+        "precision": 0.7256637168141593,
+        "recall": 0.8118811881188119,
+        "f1": 0.7663551401869159,
+        "auc": 0.9165821014234388,
+        "confusion_matrix": [
+          [
+            629,
+            93
+          ],
+          [
+            57,
+            246
+          ]
+        ]
+      },
+      "prediksi_identik": true
+    },
+    "Refraksi saja": {
+      "DT": {
+        "accuracy_latih": 0.8526110297706199,
+        "accuracy": 0.8097560975609757,
+        "precision": 0.6862068965517242,
+        "recall": 0.6567656765676567,
+        "f1": 0.6711635750421585,
+        "auc": 0.8588926067121947,
+        "confusion_matrix": [
+          [
+            631,
+            91
+          ],
+          [
+            104,
+            199
+          ]
+        ]
+      },
+      "RF": {
+        "accuracy_latih": 0.8823816495851635,
+        "accuracy": 0.8234146341463414,
+        "precision": 0.7194244604316546,
+        "recall": 0.6600660066006601,
+        "f1": 0.6884681583476764,
+        "auc": 0.8852015395445361,
+        "confusion_matrix": [
+          [
+            644,
+            78
+          ],
+          [
+            103,
+            200
+          ]
+        ]
+      },
+      "prediksi_identik": false
+    },
+    "Usia + refraksi": {
+      "DT": {
+        "accuracy_latih": 0.9175207418252807,
+        "accuracy": 0.9014634146341464,
+        "precision": 0.8176100628930818,
+        "recall": 0.858085808580858,
+        "f1": 0.8373590982286635,
+        "auc": 0.9496173994130716,
+        "confusion_matrix": [
+          [
+            664,
+            58
+          ],
+          [
+            43,
+            260
+          ]
+        ]
+      },
+      "RF": {
+        "accuracy_latih": 0.9416788677403611,
+        "accuracy": 0.9004878048780488,
+        "precision": 0.8231511254019293,
+        "recall": 0.8448844884488449,
+        "f1": 0.8338762214983714,
+        "auc": 0.9622747593318888,
+        "confusion_matrix": [
+          [
+            667,
+            55
+          ],
+          [
+            47,
+            256
+          ]
+        ]
+      },
+      "prediksi_identik": false
+    },
+    "Usia + refraksi + Add": {
+      "DT": {
+        "accuracy_latih": 1.0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "auc": 1.0,
+        "confusion_matrix": [
+          [
+            722,
+            0
+          ],
+          [
+            0,
+            303
+          ]
+        ]
+      },
+      "RF": {
+        "accuracy_latih": 1.0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "auc": 1.0,
+        "confusion_matrix": [
+          [
+            722,
+            0
+          ],
+          [
+            0,
+            303
+          ]
+        ]
+      },
+      "prediksi_identik": true
+    }
+  },
+  "mdi_rf_dengan_add": {
+    "Usia": 0.18470646105013497,
+    "OD Sph": 0.09218996632436598,
+    "OD Cyl": 0.004043093846900352,
+    "OD Axis": 0.013471978134332421,
+    "OS Sph": 0.06940248009667105,
+    "OS Cyl": 0.004272569821350847,
+    "OS Axis": 0.013853030478603328,
+    "Add": 0.6180604202476411
+  },
+  "kesalahan_per_usia": {
+    "<18": {
+      "Jumlah data": 199,
+      "Bifokal": 0,
+      "Salah DT": 0,
+      "Salah RF": 0,
+      "Salah keduanya": 0
+    },
+    "18–39": {
+      "Jumlah data": 363,
+      "Bifokal": 4,
+      "Salah DT": 2,
+      "Salah RF": 4,
+      "Salah keduanya": 2
+    },
+    "40–59": {
+      "Jumlah data": 317,
+      "Bifokal": 186,
+      "Salah DT": 70,
+      "Salah RF": 69,
+      "Salah keduanya": 55
+    },
+    "≥60": {
+      "Jumlah data": 146,
+      "Bifokal": 113,
+      "Salah DT": 29,
+      "Salah RF": 29,
+      "Salah keduanya": 25
+    },
+    "Total": {
+      "Jumlah data": 1025,
+      "Bifokal": 303,
+      "Salah DT": 101,
+      "Salah RF": 102,
+      "Salah keduanya": 82
+    }
+  },
+  "detail_40_59_rf": {
+    "false_negative": {
+      "jumlah": 36,
+      "median_od_sph": -2.25,
+      "median_usia": 46.0
+    },
+    "false_positive": {
+      "jumlah": 33,
+      "median_od_sph": 0.0,
+      "median_usia": 50.0
+    }
+  },
+  "skenario1": {
+    "DT": {
+      "accuracy_latih": 0.9987798926305514,
+      "accuracy": 0.8751219512195122,
+      "precision": 0.7986348122866894,
+      "recall": 0.7722772277227723,
+      "f1": 0.785234899328859,
+      "auc": 0.8466352175383743,
+      "confusion_matrix": [
+        [
+          663,
+          59
+        ],
+        [
+          69,
+          234
+        ]
+      ],
+      "kedalaman": 26,
+      "jumlah_daun": 437
+    },
+    "RF": {
+      "accuracy_latih": 0.9987798926305514,
+      "accuracy": 0.9034146341463415,
+      "precision": 0.8311688311688312,
+      "recall": 0.8448844884488449,
+      "f1": 0.8379705400981997,
+      "auc": 0.9600897762906484,
+      "confusion_matrix": [
+        [
+          670,
+          52
+        ],
+        [
+          47,
+          256
+        ]
+      ]
+    }
+  },
+  "skenario2": {
+    "DT": {
+      "accuracy_latih": 0.9175207418252807,
+      "accuracy": 0.9014634146341464,
+      "precision": 0.8176100628930818,
+      "recall": 0.858085808580858,
+      "f1": 0.8373590982286635,
+      "auc": 0.9496173994130716,
+      "confusion_matrix": [
+        [
+          664,
+          58
+        ],
+        [
+          43,
+          260
+        ]
+      ],
+      "kedalaman": 7,
+      "jumlah_daun": 52
+    },
+    "RF": {
+      "accuracy_latih": 0.9416788677403611,
+      "accuracy": 0.9004878048780488,
+      "precision": 0.8231511254019293,
+      "recall": 0.8448844884488449,
+      "f1": 0.8338762214983714,
+      "auc": 0.9622747593318888,
+      "confusion_matrix": [
+        [
+          667,
+          55
+        ],
+        [
+          47,
+          256
+        ]
+      ]
+    }
+  },
+  "aturan_usia": {
+    "ambang": 42,
+    "accuracy": 0.8497560975609756,
+    "precision": 0.6761229314420804,
+    "recall": 0.9438943894389439,
+    "f1": 0.7878787878787878,
+    "f1_latih": 0.7805042016806722
+  },
+  "dt_dangkal": {
+    "kedalaman_3": {
+      "accuracy_latih": 0.8892142508540751,
+      "accuracy": 0.8878048780487805,
+      "precision": 0.7781065088757396,
+      "recall": 0.8679867986798679,
+      "f1": 0.8205928237129485,
+      "auc": 0.9420225263523583,
+      "confusion_matrix": [
+        [
+          647,
+          75
+        ],
+        [
+          40,
+          263
+        ]
+      ]
+    },
+    "kedalaman_4": {
+      "accuracy_latih": 0.8982430453879942,
+      "accuracy": 0.895609756097561,
+      "precision": 0.7832369942196532,
+      "recall": 0.8943894389438944,
+      "f1": 0.8351309707241911,
+      "auc": 0.9521726410868233,
+      "confusion_matrix": [
+        [
+          647,
+          75
+        ],
+        [
+          32,
+          271
+        ]
+      ]
+    }
+  },
+  "kesalahan_sama_s2": {
+    "salah_dt": 101,
+    "salah_rf": 102,
+    "salah_keduanya": 82
+  },
+  "durasi_total_detik": 188.39778518676758
+}

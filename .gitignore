@@ -1,0 +1,11 @@
+# Data pasien tidak boleh diunggah
+*.xlsx
+*.xls
+*.csv
+
+# Keluaran program
+hasil/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

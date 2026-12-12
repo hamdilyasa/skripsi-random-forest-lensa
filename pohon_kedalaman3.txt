@@ -1,0 +1,24 @@
+Decision Tree kedalaman 3 (weights = [jumlah Single Vision, jumlah Bifokal])
+
+|--- Usia <= 41.500
+|   |--- Usia <= 38.500
+|   |   |--- Usia <= 37.500
+|   |   |   |--- weights: [2072.000, 2.000] class: 0
+|   |   |--- Usia >  37.500
+|   |   |   |--- weights: [61.000, 5.000] class: 0
+|   |--- Usia >  38.500
+|   |   |--- OD Sph <= -0.625
+|   |   |   |--- weights: [113.000, 6.000] class: 0
+|   |   |--- OD Sph >  -0.625
+|   |   |   |--- weights: [38.000, 39.000] class: 1
+|--- Usia >  41.500
+|   |--- OD Sph <= -1.625
+|   |   |--- OS Sph <= -0.625
+|   |   |   |--- weights: [208.000, 59.000] class: 0
+|   |   |--- OS Sph >  -0.625
+|   |   |   |--- weights: [13.000, 21.000] class: 1
+|   |--- OD Sph >  -1.625
+|   |   |--- OS Sph <= 2.125
+|   |   |   |--- weights: [272.000, 1022.000] class: 1
+|   |   |--- OS Sph >  2.125
+|   |   |   |--- weights: [108.000, 59.000] class: 0
